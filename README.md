@@ -1,3 +1,3 @@
 # Phase-retrieval
 
-Coming soon
+Coming soon (around September)
